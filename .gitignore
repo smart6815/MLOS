@@ -171,3 +171,5 @@ build/*.build-stamp
 *.duckdb
 *.db.wal
 *.duckdb.wal
+
+AUTO_HISTORY.txt
