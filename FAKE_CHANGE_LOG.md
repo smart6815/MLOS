@@ -17,3 +17,4 @@
 2020-09-24 15:01:13 +0000 - refactor module
 2020-09-24 15:35:48 +0000 - refactor module
 2020-09-24 14:59:18 +0000 - update docs
+2020-09-24 20:02:56 +0000 - improve function
