@@ -178,3 +178,4 @@
 2020-12-09 13:42:11 +0000 - update docs
 2020-12-11 13:41:20 +0000 - improve function
 2020-12-11 14:29:34 +0000 - improve function
+2020-12-11 10:02:20 +0000 - refactor module
